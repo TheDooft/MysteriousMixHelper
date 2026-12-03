@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.1.1
+
+- Updated for World of Warcraft 12.1.7. No functional change: the quest, the achievement and its ten criteria are the same in this build.
+
 ## v1.1.0
 
 - The window no longer slams shut the moment you hand the mix in. Turning the
